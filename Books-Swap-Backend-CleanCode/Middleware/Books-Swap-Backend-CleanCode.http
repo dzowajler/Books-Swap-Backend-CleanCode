@@ -1,0 +1,6 @@
+@Books_Swap_Backend_CleanCode_HostAddress = http://localhost:5171
+
+GET {{Books_Swap_Backend_CleanCode_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
