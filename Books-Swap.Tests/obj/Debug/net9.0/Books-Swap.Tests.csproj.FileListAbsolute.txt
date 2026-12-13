@@ -1,0 +1,11 @@
+C:\Users\dzowa\Desktop\Books-Swap-Backend-CleanCode\Books-Swap.Tests\bin\Debug\net9.0\Books-Swap.Tests.deps.json
+C:\Users\dzowa\Desktop\Books-Swap-Backend-CleanCode\Books-Swap.Tests\bin\Debug\net9.0\Books-Swap.Tests.dll
+C:\Users\dzowa\Desktop\Books-Swap-Backend-CleanCode\Books-Swap.Tests\bin\Debug\net9.0\Books-Swap.Tests.pdb
+C:\Users\dzowa\Desktop\Books-Swap-Backend-CleanCode\Books-Swap.Tests\obj\Debug\net9.0\Books-Swap.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dzowa\Desktop\Books-Swap-Backend-CleanCode\Books-Swap.Tests\obj\Debug\net9.0\Books-Swap.Tests.AssemblyInfoInputs.cache
+C:\Users\dzowa\Desktop\Books-Swap-Backend-CleanCode\Books-Swap.Tests\obj\Debug\net9.0\Books-Swap.Tests.AssemblyInfo.cs
+C:\Users\dzowa\Desktop\Books-Swap-Backend-CleanCode\Books-Swap.Tests\obj\Debug\net9.0\Books-Swap.Tests.csproj.CoreCompileInputs.cache
+C:\Users\dzowa\Desktop\Books-Swap-Backend-CleanCode\Books-Swap.Tests\obj\Debug\net9.0\Books-Swap.Tests.dll
+C:\Users\dzowa\Desktop\Books-Swap-Backend-CleanCode\Books-Swap.Tests\obj\Debug\net9.0\refint\Books-Swap.Tests.dll
+C:\Users\dzowa\Desktop\Books-Swap-Backend-CleanCode\Books-Swap.Tests\obj\Debug\net9.0\Books-Swap.Tests.pdb
+C:\Users\dzowa\Desktop\Books-Swap-Backend-CleanCode\Books-Swap.Tests\obj\Debug\net9.0\ref\Books-Swap.Tests.dll
