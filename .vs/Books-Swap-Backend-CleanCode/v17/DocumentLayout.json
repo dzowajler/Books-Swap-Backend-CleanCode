@@ -1,0 +1,247 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dzowa\\Desktop\\Books-Swap-Backend-CleanCode\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D77780BA-BAD1-4AF9-8BF6-0FE773EDC688}|Books-Swap.Application\\Books-Swap.Application.csproj|c:\\users\\dzowa\\desktop\\books-swap-backend-cleancode\\books-swap.application\\cqrs\\handlers\\commandhandlers\\authcommandhandlers\\registercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D77780BA-BAD1-4AF9-8BF6-0FE773EDC688}|Books-Swap.Application\\Books-Swap.Application.csproj|solutionrelative:books-swap.application\\cqrs\\handlers\\commandhandlers\\authcommandhandlers\\registercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D77780BA-BAD1-4AF9-8BF6-0FE773EDC688}|Books-Swap.Application\\Books-Swap.Application.csproj|c:\\users\\dzowa\\desktop\\books-swap-backend-cleancode\\books-swap.application\\cqrs\\handlers\\commandhandlers\\authcommandhandlers\\iregistercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D77780BA-BAD1-4AF9-8BF6-0FE773EDC688}|Books-Swap.Application\\Books-Swap.Application.csproj|solutionrelative:books-swap.application\\cqrs\\handlers\\commandhandlers\\authcommandhandlers\\iregistercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D77780BA-BAD1-4AF9-8BF6-0FE773EDC688}|Books-Swap.Application\\Books-Swap.Application.csproj|c:\\users\\dzowa\\desktop\\books-swap-backend-cleancode\\books-swap.application\\usecases\\userservices\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D77780BA-BAD1-4AF9-8BF6-0FE773EDC688}|Books-Swap.Application\\Books-Swap.Application.csproj|solutionrelative:books-swap.application\\usecases\\userservices\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50AAFEC9-1D72-49A1-8E93-AAE4EFA390D0}|Books-Swap-Backend-CleanCode\\Books-Swap.Presentation.csproj|c:\\users\\dzowa\\desktop\\books-swap-backend-cleancode\\books-swap-backend-cleancode\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50AAFEC9-1D72-49A1-8E93-AAE4EFA390D0}|Books-Swap-Backend-CleanCode\\Books-Swap.Presentation.csproj|solutionrelative:books-swap-backend-cleancode\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D77780BA-BAD1-4AF9-8BF6-0FE773EDC688}|Books-Swap.Application\\Books-Swap.Application.csproj|c:\\users\\dzowa\\desktop\\books-swap-backend-cleancode\\books-swap.application\\cqrs\\handlers\\commandhandlers\\authcommandhandlers\\logincommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D77780BA-BAD1-4AF9-8BF6-0FE773EDC688}|Books-Swap.Application\\Books-Swap.Application.csproj|solutionrelative:books-swap.application\\cqrs\\handlers\\commandhandlers\\authcommandhandlers\\logincommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCF8620F-32E8-4115-8971-F4135DBCEF6F}|Books-Swap.Infrastructure\\Books-Swap.Infrastructure.csproj|c:\\users\\dzowa\\desktop\\books-swap-backend-cleancode\\books-swap.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCF8620F-32E8-4115-8971-F4135DBCEF6F}|Books-Swap.Infrastructure\\Books-Swap.Infrastructure.csproj|solutionrelative:books-swap.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50AAFEC9-1D72-49A1-8E93-AAE4EFA390D0}|Books-Swap-Backend-CleanCode\\Books-Swap.Presentation.csproj|c:\\users\\dzowa\\desktop\\books-swap-backend-cleancode\\books-swap-backend-cleancode\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50AAFEC9-1D72-49A1-8E93-AAE4EFA390D0}|Books-Swap-Backend-CleanCode\\Books-Swap.Presentation.csproj|solutionrelative:books-swap-backend-cleancode\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50AAFEC9-1D72-49A1-8E93-AAE4EFA390D0}|Books-Swap-Backend-CleanCode\\Books-Swap.Presentation.csproj|c:\\users\\dzowa\\desktop\\books-swap-backend-cleancode\\books-swap-backend-cleancode\\middleware\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50AAFEC9-1D72-49A1-8E93-AAE4EFA390D0}|Books-Swap-Backend-CleanCode\\Books-Swap.Presentation.csproj|solutionrelative:books-swap-backend-cleancode\\middleware\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCF8620F-32E8-4115-8971-F4135DBCEF6F}|Books-Swap.Infrastructure\\Books-Swap.Infrastructure.csproj|c:\\users\\dzowa\\desktop\\books-swap-backend-cleancode\\books-swap.infrastructure\\persistence\\dbcontexts\\booksswapdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCF8620F-32E8-4115-8971-F4135DBCEF6F}|Books-Swap.Infrastructure\\Books-Swap.Infrastructure.csproj|solutionrelative:books-swap.infrastructure\\persistence\\dbcontexts\\booksswapdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D77780BA-BAD1-4AF9-8BF6-0FE773EDC688}|Books-Swap.Application\\Books-Swap.Application.csproj|c:\\users\\dzowa\\desktop\\books-swap-backend-cleancode\\books-swap.application\\usecases\\authentication\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D77780BA-BAD1-4AF9-8BF6-0FE773EDC688}|Books-Swap.Application\\Books-Swap.Application.csproj|solutionrelative:books-swap.application\\usecases\\authentication\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dzowa\\Desktop\\Books-Swap-Backend-CleanCode\\Books-Swap-Backend-CleanCode\\bin\\Debug\\net9.0\\Middleware\\appsettings.Development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Books-Swap-Backend-CleanCode\\bin\\Debug\\net9.0\\Middleware\\appsettings.Development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dzowa\\Desktop\\Books-Swap-Backend-CleanCode\\Books-Swap-Backend-CleanCode\\bin\\Debug\\net9.0\\Middleware\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Books-Swap-Backend-CleanCode\\bin\\Debug\\net9.0\\Middleware\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50AAFEC9-1D72-49A1-8E93-AAE4EFA390D0}|Books-Swap-Backend-CleanCode\\Books-Swap.Presentation.csproj|c:\\users\\dzowa\\desktop\\books-swap-backend-cleancode\\books-swap-backend-cleancode\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{50AAFEC9-1D72-49A1-8E93-AAE4EFA390D0}|Books-Swap-Backend-CleanCode\\Books-Swap.Presentation.csproj|solutionrelative:books-swap-backend-cleancode\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dzowa\\Desktop\\Books-Swap-Backend-CleanCode\\.vs\\Books-Swap-Backend-CleanCode\\v17\\DocumentLayout.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.vs\\Books-Swap-Backend-CleanCode\\v17\\DocumentLayout.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IRegisterCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\dzowa\\Desktop\\Books-Swap-Backend-CleanCode\\Books-Swap.Application\\CQRS\\Handlers\\CommandHandlers\\AuthCommandHandlers\\IRegisterCommandHandler.cs",
+              "RelativeDocumentMoniker": "Books-Swap.Application\\CQRS\\Handlers\\CommandHandlers\\AuthCommandHandlers\\IRegisterCommandHandler.cs",
+              "ToolTip": "C:\\Users\\dzowa\\Desktop\\Books-Swap-Backend-CleanCode\\Books-Swap.Application\\CQRS\\Handlers\\CommandHandlers\\AuthCommandHandlers\\IRegisterCommandHandler.cs",
+              "RelativeToolTip": "Books-Swap.Application\\CQRS\\Handlers\\CommandHandlers\\AuthCommandHandlers\\IRegisterCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T16:22:25.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BooksSwapDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\dzowa\\Desktop\\Books-Swap-Backend-CleanCode\\Books-Swap.Infrastructure\\Persistence\\DbContexts\\BooksSwapDbContext.cs",
+              "RelativeDocumentMoniker": "Books-Swap.Infrastructure\\Persistence\\DbContexts\\BooksSwapDbContext.cs",
+              "ToolTip": "C:\\Users\\dzowa\\Desktop\\Books-Swap-Backend-CleanCode\\Books-Swap.Infrastructure\\Persistence\\DbContexts\\BooksSwapDbContext.cs",
+              "RelativeToolTip": "Books-Swap.Infrastructure\\Persistence\\DbContexts\\BooksSwapDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T20:27:54.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\dzowa\\Desktop\\Books-Swap-Backend-CleanCode\\Books-Swap.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Books-Swap.Infrastructure\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\dzowa\\Desktop\\Books-Swap-Backend-CleanCode\\Books-Swap.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "Books-Swap.Infrastructure\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowBcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T20:27:04.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RegisterCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\dzowa\\Desktop\\Books-Swap-Backend-CleanCode\\Books-Swap.Application\\CQRS\\Handlers\\CommandHandlers\\AuthCommandHandlers\\RegisterCommandHandler.cs",
+              "RelativeDocumentMoniker": "Books-Swap.Application\\CQRS\\Handlers\\CommandHandlers\\AuthCommandHandlers\\RegisterCommandHandler.cs",
+              "ToolTip": "C:\\Users\\dzowa\\Desktop\\Books-Swap-Backend-CleanCode\\Books-Swap.Application\\CQRS\\Handlers\\CommandHandlers\\AuthCommandHandlers\\RegisterCommandHandler.cs",
+              "RelativeToolTip": "Books-Swap.Application\\CQRS\\Handlers\\CommandHandlers\\AuthCommandHandlers\\RegisterCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T20:12:20.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dzowa\\Desktop\\Books-Swap-Backend-CleanCode\\Books-Swap-Backend-CleanCode\\Middleware\\Program.cs",
+              "RelativeDocumentMoniker": "Books-Swap-Backend-CleanCode\\Middleware\\Program.cs",
+              "ToolTip": "C:\\Users\\dzowa\\Desktop\\Books-Swap-Backend-CleanCode\\Books-Swap-Backend-CleanCode\\Middleware\\Program.cs",
+              "RelativeToolTip": "Books-Swap-Backend-CleanCode\\Middleware\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T19:50:16.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "C:\\Users\\dzowa\\Desktop\\Books-Swap-Backend-CleanCode\\Books-Swap-Backend-CleanCode\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "Books-Swap-Backend-CleanCode\\Controllers\\BooksController.cs",
+              "ToolTip": "C:\\Users\\dzowa\\Desktop\\Books-Swap-Backend-CleanCode\\Books-Swap-Backend-CleanCode\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "Books-Swap-Backend-CleanCode\\Controllers\\BooksController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T19:45:23.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\dzowa\\Desktop\\Books-Swap-Backend-CleanCode\\Books-Swap.Application\\UseCases\\UserServices\\AuthService.cs",
+              "RelativeDocumentMoniker": "Books-Swap.Application\\UseCases\\UserServices\\AuthService.cs",
+              "ToolTip": "C:\\Users\\dzowa\\Desktop\\Books-Swap-Backend-CleanCode\\Books-Swap.Application\\UseCases\\UserServices\\AuthService.cs",
+              "RelativeToolTip": "Books-Swap.Application\\UseCases\\UserServices\\AuthService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAmwBsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T20:10:47.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\dzowa\\Desktop\\Books-Swap-Backend-CleanCode\\Books-Swap.Application\\CQRS\\Handlers\\CommandHandlers\\AuthCommandHandlers\\LoginCommandHandler.cs",
+              "RelativeDocumentMoniker": "Books-Swap.Application\\CQRS\\Handlers\\CommandHandlers\\AuthCommandHandlers\\LoginCommandHandler.cs",
+              "ToolTip": "C:\\Users\\dzowa\\Desktop\\Books-Swap-Backend-CleanCode\\Books-Swap.Application\\CQRS\\Handlers\\CommandHandlers\\AuthCommandHandlers\\LoginCommandHandler.cs",
+              "RelativeToolTip": "Books-Swap.Application\\CQRS\\Handlers\\CommandHandlers\\AuthCommandHandlers\\LoginCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T21:28:11.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\dzowa\\Desktop\\Books-Swap-Backend-CleanCode\\Books-Swap-Backend-CleanCode\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Books-Swap-Backend-CleanCode\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\dzowa\\Desktop\\Books-Swap-Backend-CleanCode\\Books-Swap-Backend-CleanCode\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Books-Swap-Backend-CleanCode\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAwBoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T19:45:26.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DocumentLayout.json",
+              "DocumentMoniker": "C:\\Users\\dzowa\\Desktop\\Books-Swap-Backend-CleanCode\\.vs\\Books-Swap-Backend-CleanCode\\v17\\DocumentLayout.json",
+              "RelativeDocumentMoniker": ".vs\\Books-Swap-Backend-CleanCode\\v17\\DocumentLayout.json",
+              "ToolTip": "C:\\Users\\dzowa\\Desktop\\Books-Swap-Backend-CleanCode\\.vs\\Books-Swap-Backend-CleanCode\\v17\\DocumentLayout.json",
+              "RelativeToolTip": ".vs\\Books-Swap-Backend-CleanCode\\v17\\DocumentLayout.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-13T19:48:55.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "JwtTokenService.cs",
+              "DocumentMoniker": "C:\\Users\\dzowa\\Desktop\\Books-Swap-Backend-CleanCode\\Books-Swap.Application\\UseCases\\Authentication\\JwtTokenService.cs",
+              "RelativeDocumentMoniker": "Books-Swap.Application\\UseCases\\Authentication\\JwtTokenService.cs",
+              "ToolTip": "C:\\Users\\dzowa\\Desktop\\Books-Swap-Backend-CleanCode\\Books-Swap.Application\\UseCases\\Authentication\\JwtTokenService.cs",
+              "RelativeToolTip": "Books-Swap.Application\\UseCases\\Authentication\\JwtTokenService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAswDQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T20:11:25.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\dzowa\\Desktop\\Books-Swap-Backend-CleanCode\\Books-Swap-Backend-CleanCode\\bin\\Debug\\net9.0\\Middleware\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Books-Swap-Backend-CleanCode\\bin\\Debug\\net9.0\\Middleware\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\dzowa\\Desktop\\Books-Swap-Backend-CleanCode\\Books-Swap-Backend-CleanCode\\bin\\Debug\\net9.0\\Middleware\\appsettings.Development.json",
+              "RelativeToolTip": "Books-Swap-Backend-CleanCode\\bin\\Debug\\net9.0\\Middleware\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-13T19:51:51.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\dzowa\\Desktop\\Books-Swap-Backend-CleanCode\\Books-Swap-Backend-CleanCode\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Books-Swap-Backend-CleanCode\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\dzowa\\Desktop\\Books-Swap-Backend-CleanCode\\Books-Swap-Backend-CleanCode\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Books-Swap-Backend-CleanCode\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-13T19:51:38.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\dzowa\\Desktop\\Books-Swap-Backend-CleanCode\\Books-Swap-Backend-CleanCode\\bin\\Debug\\net9.0\\Middleware\\appsettings.json",
+              "RelativeDocumentMoniker": "Books-Swap-Backend-CleanCode\\bin\\Debug\\net9.0\\Middleware\\appsettings.json",
+              "ToolTip": "C:\\Users\\dzowa\\Desktop\\Books-Swap-Backend-CleanCode\\Books-Swap-Backend-CleanCode\\bin\\Debug\\net9.0\\Middleware\\appsettings.json",
+              "RelativeToolTip": "Books-Swap-Backend-CleanCode\\bin\\Debug\\net9.0\\Middleware\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-13T19:51:53.293Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
