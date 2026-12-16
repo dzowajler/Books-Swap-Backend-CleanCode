@@ -78,8 +78,7 @@
               "RelativeToolTip": "Books-Swap.Application\\CQRS\\Handlers\\CommandHandlers\\AuthCommandHandlers\\IRegisterCommandHandler.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-16T16:22:25.017Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-16T16:22:25.017Z"
             },
             {
               "$type": "Document",
@@ -113,7 +112,7 @@
               "RelativeDocumentMoniker": "Books-Swap.Application\\CQRS\\Handlers\\CommandHandlers\\AuthCommandHandlers\\RegisterCommandHandler.cs",
               "ToolTip": "C:\\Users\\dzowa\\Desktop\\Books-Swap-Backend-CleanCode\\Books-Swap.Application\\CQRS\\Handlers\\CommandHandlers\\AuthCommandHandlers\\RegisterCommandHandler.cs",
               "RelativeToolTip": "Books-Swap.Application\\CQRS\\Handlers\\CommandHandlers\\AuthCommandHandlers\\RegisterCommandHandler.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBQAAAAaAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-13T20:12:20.721Z",
               "EditorCaption": ""
@@ -152,8 +151,7 @@
               "RelativeToolTip": "Books-Swap.Application\\UseCases\\UserServices\\AuthService.cs",
               "ViewState": "AgIAABAAAAAAAAAAAAAmwBsAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-13T20:10:47.087Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-13T20:10:47.087Z"
             },
             {
               "$type": "Document",

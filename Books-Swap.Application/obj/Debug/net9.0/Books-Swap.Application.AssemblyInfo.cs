@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Books-Swap.Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+566af2843286feab73170680010ff69fd32ebb66")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ea4721d9cffa6450e0624cb63ad8c9ade8f129f5")]
 [assembly: System.Reflection.AssemblyProductAttribute("Books-Swap.Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Books-Swap.Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
