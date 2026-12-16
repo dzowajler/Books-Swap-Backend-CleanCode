@@ -16,10 +16,6 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="Controllers\UsersControllers\" />
-  </ItemGroup>
-
-  <ItemGroup>
     <ProjectReference Include="..\Books-Swap.Application\Books-Swap.Application.csproj" />
     <ProjectReference Include="..\Books-Swap.Infrastructure\Books-Swap.Infrastructure.csproj" />
   </ItemGroup>

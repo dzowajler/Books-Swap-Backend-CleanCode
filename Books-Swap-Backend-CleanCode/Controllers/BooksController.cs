@@ -1,7 +1,7 @@
 ﻿using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 
-namespace Books_Swap_Backend_CleanCode.Controllers.BooksControllers
+namespace Books_Swap_Backend_CleanCode.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]

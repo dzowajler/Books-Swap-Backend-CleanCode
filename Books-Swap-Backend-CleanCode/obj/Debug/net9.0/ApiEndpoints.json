@@ -1,6 +1,6 @@
 [
   {
-    "ContainingType": "Books_Swap_Backend_CleanCode.Controllers.BooksControllers.BooksController",
+    "ContainingType": "Books_Swap_Backend_CleanCode.Controllers.BooksController",
     "Method": "GetAllBooksAsync",
     "RelativePath": "books",
     "HttpMethod": "GET",
@@ -16,7 +16,7 @@
     ]
   },
   {
-    "ContainingType": "Books_Swap_Backend_CleanCode.Controllers.BooksControllers.BooksController",
+    "ContainingType": "Books_Swap_Backend_CleanCode.Controllers.BooksController",
     "Method": "GetBookByIdAsync",
     "RelativePath": "books/{id}",
     "HttpMethod": "GET",
@@ -38,7 +38,7 @@
     ]
   },
   {
-    "ContainingType": "Books_Swap_Backend_CleanCode.Controllers.BooksControllers.BooksController",
+    "ContainingType": "Books_Swap_Backend_CleanCode.Controllers.BooksController",
     "Method": "SearchForBooksByTitleAsync",
     "RelativePath": "books/search",
     "HttpMethod": "GET",
@@ -54,7 +54,7 @@
     ]
   },
   {
-    "ContainingType": "Books_Swap_Backend_CleanCode.Controllers.AuthControllers.AuthController",
+    "ContainingType": "Books_Swap_Backend_CleanCode.Controllers.AuthController",
     "Method": "LoginAsync",
     "RelativePath": "login",
     "HttpMethod": "POST",
@@ -80,7 +80,7 @@
     ]
   },
   {
-    "ContainingType": "Books_Swap_Backend_CleanCode.Controllers.AuthControllers.AuthController",
+    "ContainingType": "Books_Swap_Backend_CleanCode.Controllers.AuthController",
     "Method": "RegisterAsync",
     "RelativePath": "register",
     "HttpMethod": "POST",

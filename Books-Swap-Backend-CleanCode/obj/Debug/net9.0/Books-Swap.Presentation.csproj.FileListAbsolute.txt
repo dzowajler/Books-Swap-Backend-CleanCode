@@ -80,3 +80,4 @@ C:\Users\dzowa\Desktop\Books-Swap-Backend-CleanCode\Books-Swap-Backend-CleanCode
 C:\Users\dzowa\Desktop\Books-Swap-Backend-CleanCode\Books-Swap-Backend-CleanCode\bin\Debug\net9.0\Books-Swap.Infrastructure.dll
 C:\Users\dzowa\Desktop\Books-Swap-Backend-CleanCode\Books-Swap-Backend-CleanCode\bin\Debug\net9.0\Books-Swap.Application.pdb
 C:\Users\dzowa\Desktop\Books-Swap-Backend-CleanCode\Books-Swap-Backend-CleanCode\bin\Debug\net9.0\Books-Swap.Infrastructure.pdb
+C:\Users\dzowa\Desktop\Books-Swap-Backend-CleanCode\Books-Swap-Backend-CleanCode\obj\Debug\net9.0\Books-Swap.Presentation.sourcelink.json

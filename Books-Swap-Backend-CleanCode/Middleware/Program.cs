@@ -3,7 +3,7 @@
 using Books_Swap.Application.Interfaces;
 using Books_Swap.Application.UseCases.UserServices;
 using Books_Swap.Infrastructure.Persistence.DbContexts;
-using Books_Swap.Infrastructure.Repositories.UsersRepositories;
+using Books_Swap.Infrastructure.Repositories;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);

@@ -3,7 +3,7 @@ using Books_Swap_Backend_CleanCode.ViewModels.ApiModels;
 using Books_Swap_Backend_CleanCode.ViewModels.UserModels;
 using Microsoft.AspNetCore.Mvc;
 
-namespace Books_Swap_Backend_CleanCode.Controllers.AuthControllers
+namespace Books_Swap_Backend_CleanCode.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
