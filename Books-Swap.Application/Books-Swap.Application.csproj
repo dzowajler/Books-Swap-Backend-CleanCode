@@ -8,7 +8,12 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Folder Include="CQRS\Handlers\CommandHandlers\BooksCommandHandlers\" />
+    <Compile Remove="CQRS\Handlers\CommandHandlers\BooksCommandHandlers\**" />
+    <EmbeddedResource Remove="CQRS\Handlers\CommandHandlers\BooksCommandHandlers\**" />
+    <None Remove="CQRS\Handlers\CommandHandlers\BooksCommandHandlers\**" />
+  </ItemGroup>
+
+  <ItemGroup>
     <Folder Include="CQRS\Handlers\CommandHandlers\UserBooksCommandHandlers\" />
     <Folder Include="Validators\" />
   </ItemGroup>
