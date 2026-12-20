@@ -17,13 +17,13 @@ namespace Books_Swap.Application.CQRS.Handlers.QueryHandlers.BooksQueryHandlers
     {
         private IBooksRepository _booksRepository { get; set; }
 
-        private Dictionary<BookSearchField, Func<string, CancellationToken, Task<IEnumerable<Book>>>> _searchBySingleParamBooksDict;
+        private Dictionary<BookSearchField, Func<string, CancellationToken, Task<IEnumerable<Book>>>> _searchBySingleParamBooksFuncsDict;
 
         public BooksSearchCommandHandler(IBooksRepository booksRepository)
         {
             _booksRepository = booksRepository;
 
-            _searchBySingleParamBooksDict = new Dictionary<BookSearchField, Func<string, CancellationToken, Task<IEnumerable<Book>>>> {
+            _searchBySingleParamBooksFuncsDict = new Dictionary<BookSearchField, Func<string, CancellationToken, Task<IEnumerable<Book>>>> {
                 { BookSearchField.Title, _booksRepository.GetBooksByTitleAsync },
                 { BookSearchField.Author, _booksRepository.GetBooksByAuthorAsync },
                 { BookSearchField.Genre, _booksRepository.GetBooksByGenreAsync }
@@ -54,7 +54,7 @@ namespace Books_Swap.Application.CQRS.Handlers.QueryHandlers.BooksQueryHandlers
             }
             else
             {
-                var singleSearchFuncAndParam = _searchBySingleParamBooksDict.Where(x => x.Key == bookParamSingleSearch.BookSearchField)
+                var singleSearchFuncAndParam = _searchBySingleParamBooksFuncsDict.Where(x => x.Key == bookParamSingleSearch.BookSearchField)
                  .Single();
 
                 result = await singleSearchFuncAndParam.Value.Invoke(bookParamSingleSearch.BookSearchData, cancellationToken);
