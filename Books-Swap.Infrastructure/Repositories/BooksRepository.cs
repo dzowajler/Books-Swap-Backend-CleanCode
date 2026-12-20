@@ -92,7 +92,7 @@ namespace Books_Swap.Infrastructure.Repositories
 
         public async Task<Book> GetBookByIdAsync(int id, CancellationToken cancellationToken)
         {
-            var dbResult = await _dbContext.Books.Where( x=> x.BookId == id).SingleAsync(cancellationToken);
+            var dbResult = await _dbContext.Books.SingleOrDefaultAsync(x => x.BookId == id);
 
             return dbResult.ToDomainModel();
         }
