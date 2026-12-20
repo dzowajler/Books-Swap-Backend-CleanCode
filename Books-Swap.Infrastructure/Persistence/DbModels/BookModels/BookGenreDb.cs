@@ -8,12 +8,12 @@ using System.Threading.Tasks;
 
 namespace Books_Swap.Infrastructure.Persistence.DbModels.BooksModels
 {
-    [Table("BooksStatuses")]
-    public class BookStatus
+    [Table("BookGenres")]
+    public class BookGenreDb
     {
         [Key]
-        public int BookStatusId { get; set; }
+        public int BookGenreId { get; set; }
 
-        public string Status { get; set; }
+        public string Genre { get; set; }
     }
 }

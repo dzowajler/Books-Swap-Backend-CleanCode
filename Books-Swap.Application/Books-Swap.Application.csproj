@@ -8,9 +8,13 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Folder Include="CQRS\Handlers\CommandHandlers\BooksCommandHandlers\" />
+    <Compile Remove="CQRS\Handlers\CommandHandlers\BooksCommandHandlers\**" />
+    <EmbeddedResource Remove="CQRS\Handlers\CommandHandlers\BooksCommandHandlers\**" />
+    <None Remove="CQRS\Handlers\CommandHandlers\BooksCommandHandlers\**" />
+  </ItemGroup>
+
+  <ItemGroup>
     <Folder Include="CQRS\Handlers\CommandHandlers\UserBooksCommandHandlers\" />
-    <Folder Include="CQRS\Handlers\QueryHandlers\BooksQueryHandlers\" />
     <Folder Include="Validators\" />
   </ItemGroup>
 
@@ -18,6 +22,10 @@
     <PackageReference Include="Microsoft.Extensions.Configuration" Version="11.0.1" />
     <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="9.0.0" />
     <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="6.35.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Books-Swap.Domain\Books-Swap.Domain.csproj" />
   </ItemGroup>
 
 </Project>

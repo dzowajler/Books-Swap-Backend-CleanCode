@@ -1,4 +1,5 @@
 ﻿using Books_Swap.Application.CQRS.Commands.UserCommands;
+using Books_Swap.Application.CQRS.Handlers.CommandHandlers.AuthCommandHandlers.Interfaces;
 using Books_Swap.Application.Interfaces;
 using Books_Swap_Backend_CleanCode.ViewModels.ApiModels;
 using Books_Swap_Backend_CleanCode.ViewModels.UserModels;

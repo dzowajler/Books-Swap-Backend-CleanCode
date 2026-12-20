@@ -12,12 +12,12 @@ namespace Books_Swap.Infrastructure.Persistence.DbContexts
     public class BooksSwapDbContext : DbContext
     {
         public DbSet<BookCondition> BookConditions { get; set; }
-        public DbSet<BookGenre> BookGenres { get; set; }
-        public DbSet<BookStatus> BookStatuses { get; set; }
+        public DbSet<BookGenreDb> BookGenres { get; set; }
+        public DbSet<BookStatusDb> BookStatuses { get; set; }
 
-        public DbSet<Book> Books { get; set; }
-        public DbSet<User> Users { get; set; }
-        public DbSet<BookOwners> BookOwners { get; set; }
+        public DbSet<BookDb> Books { get; set; }
+        public DbSet<UserDb> Users { get; set; }
+        public DbSet<BookOwnerDb> BookOwners { get; set; }
 
         public BooksSwapDbContext(DbContextOptions<BooksSwapDbContext> options) : base(options)
         {

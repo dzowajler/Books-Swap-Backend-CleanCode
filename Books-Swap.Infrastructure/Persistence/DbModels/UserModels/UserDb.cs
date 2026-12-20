@@ -9,7 +9,7 @@ using System.Threading.Tasks;
 namespace Books_Swap.Infrastructure.Persistence.DbModels.UsersModels
 {
     [Table("Users")]
-    public class User
+    public class UserDb
     {
         [Key]
         public int UserId { get; set; }

@@ -12,11 +12,11 @@ using System.Threading.Tasks;
 
 namespace Books_Swap.Infrastructure.Repositories
 {
-    public class UserRepository : IUserRepository
+    public class UsersRepository : IUserRepository
     {
         private BooksSwapDbContext _dbContext;
 
-        public UserRepository(BooksSwapDbContext booksSwapDbContext)
+        public UsersRepository(BooksSwapDbContext booksSwapDbContext)
         {
             _dbContext = booksSwapDbContext;
         }
@@ -31,7 +31,7 @@ namespace Books_Swap.Infrastructure.Repositories
 
             if (userAlreadyExists == null)
             {
-                _dbContext.Users.Add(new User()
+                _dbContext.Users.Add(new UserDb()
                 {
                     Email = registerCommand.Email,
                     PasswordHash = registerCommand.Password,

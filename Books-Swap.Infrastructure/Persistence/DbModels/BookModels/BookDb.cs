@@ -9,7 +9,7 @@ using System.Threading.Tasks;
 namespace Books_Swap.Infrastructure.Persistence.DbModels.BooksModels
 {
     [Table("Books")]
-    public class Book
+    public class BookDb
     {
         [Key]
         public int BookId { get; set; }
@@ -33,6 +33,6 @@ namespace Books_Swap.Infrastructure.Persistence.DbModels.BooksModels
         public int BookGenreId { get; set; }
 
         [ForeignKey("BookGenreId")]
-        public BookGenre BookGenre { get; set; }
+        public BookGenreDb BookGenre { get; set; }
     }
 }

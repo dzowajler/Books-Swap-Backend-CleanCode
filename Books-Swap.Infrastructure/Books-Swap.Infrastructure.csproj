@@ -24,6 +24,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\Books-Swap.Application\Books-Swap.Application.csproj" />
+    <ProjectReference Include="..\Books-Swap.Domain\Books-Swap.Domain.csproj" />
   </ItemGroup>
 
 </Project>

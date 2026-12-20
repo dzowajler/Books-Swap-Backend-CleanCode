@@ -6,10 +6,10 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Books_Swap.Application.CQRS.Handlers.CommandHandlers.AuthCommandHandlers
+namespace Books_Swap.Application.CQRS.Handlers.CommandHandlers.AuthCommandHandlers.Interfaces
 {
-    public interface ILoginCommandHandler
+    public interface IRegisterCommandHandler
     {
-        Task<UserViewModel> HandleAsync(LoginCommand loginCommand, CancellationToken cancellationToken);
+        Task<bool> HandleAsync(RegisterCommand registerCommand, CancellationToken cancellationToken);
     }
 }

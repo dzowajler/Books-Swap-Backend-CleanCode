@@ -10,7 +10,7 @@ using System.Threading.Tasks;
 namespace Books_Swap.Infrastructure.Persistence.DbModels.UsersModels
 {
     [Table("BookOwners")]
-    public class BookOwners
+    public class BookOwnerDb
     {
         [Key]
         public int UsersBooksId { get; set; }
@@ -18,10 +18,10 @@ namespace Books_Swap.Infrastructure.Persistence.DbModels.UsersModels
         public int BookId { get; set; }
 
         [ForeignKey("BookId")]
-        public Book Book { get; set; }
+        public BookDb Book { get; set; }
         public int UserId { get; set; }
 
         [ForeignKey("UserId")]
-        public User User { get; set; }
+        public UserDb User { get; set; }
     }
 }
