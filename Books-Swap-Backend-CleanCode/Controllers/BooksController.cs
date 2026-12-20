@@ -25,7 +25,7 @@ namespace Books_Swap_Backend_CleanCode.Controllers
         [HttpGet("/books/{id:int:min(1)}")]
         public Task<ApiResponse> GetBookByIdAsync(int id, CancellationToken cancellationToken)
         {
-            return _booksSearchService.GetBooksByParamsAsync(new BookQuery() { BookId = id.ToString()}, cancellationToken);
+            return _booksSearchService.GetBooksByParamsAsync(new BookQuery() { BookId = id}, cancellationToken);
         }
 
         [HttpGet("/books/search")]
