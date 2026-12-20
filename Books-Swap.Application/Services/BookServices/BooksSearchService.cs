@@ -37,6 +37,20 @@ namespace Books_Swap.Application.UseCases.BookServices
             return new ApiSuccess() { Code = "200", ResponseData = result, Message = "Data was found"};
         }
 
+        public async Task<ApiResponse> GetBookByIdAsync(int bookId, CancellationToken cancellationToken)
+        {
+            var result = await _booksSearchCommandHandler.HandleAsync(bookId, cancellationToken);
+
+            if (result == null)
+                return new ApiError()
+                {
+                    Code = "404",
+                    Message = $"No data found for Id {bookId}"
+                };
+
+            return new ApiSuccess() { Code = "200", ResponseData = result, Message = "Data was found" };
+        }
+
         // moze byc single query - id, title, author, etc
         // moze byc multiple query - title && author, title && genre
 
@@ -55,12 +69,13 @@ namespace Books_Swap.Application.UseCases.BookServices
                 return new ApiError() 
                 { 
                     Code = "500",
-                    Message = "bookQuery doesn't contain any set parameters"
+                    Message = "bookQuery doesn't contain any search parameters"
                 };
 
             if (extractedBookQuery.Count() == 1)
             {
                 var result = await _booksSearchCommandHandler.HandleAsync(extractedBookQuery.Single(), cancellationToken);
+
                 return new ApiSuccess()
                 {
                     Code = "200",

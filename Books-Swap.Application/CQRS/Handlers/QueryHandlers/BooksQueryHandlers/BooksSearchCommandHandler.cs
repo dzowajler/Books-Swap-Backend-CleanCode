@@ -44,26 +44,27 @@ namespace Books_Swap.Application.CQRS.Handlers.QueryHandlers.BooksQueryHandlers
 
         public async Task<IEnumerable<Book>> HandleAsync(BookFieldSearch bookParamSingleSearch, CancellationToken cancellationToken)
         {
-            IEnumerable<Book> result;
-
-            if (bookParamSingleSearch.BookSearchField == BookSearchField.BookId)
-            {
-                result = new List<Book>() {
-                    await _booksRepository.GetBookByIdAsync(Convert.ToInt32(bookParamSingleSearch.BookSearchData), cancellationToken)
-                };
-            }
-            else
-            {
-                var singleSearchFuncAndParam = _searchBySingleParamBooksFuncsDict.Where(x => x.Key == bookParamSingleSearch.BookSearchField)
-                 .Single();
-
-                result = await singleSearchFuncAndParam.Value.Invoke(bookParamSingleSearch.BookSearchData, cancellationToken);
-            }
-
+            var singleSearchFuncAndParam = _searchBySingleParamBooksFuncsDict.Where(x => x.Key == bookParamSingleSearch.BookSearchField)
+             .Single();
+            
+            var result = await singleSearchFuncAndParam.Value.Invoke(bookParamSingleSearch.BookSearchData, cancellationToken);
+            
             if (result.IsNullOrEmpty())
                 return Enumerable.Empty<Book>();
-
+           
             await _booksRepository.SetBooksGenresAsync(result, cancellationToken);
+
+            return result;
+        }
+
+        public async Task<Book> HandleAsync(int bookId, CancellationToken cancellationToken)
+        {
+            var result = await _booksRepository.GetBookByIdAsync(bookId, cancellationToken);
+
+            if (result == null)
+                return null;
+
+            await _booksRepository.SetBooksGenresAsync(new List<Book>() { result }, cancellationToken);
 
             return result;
         }

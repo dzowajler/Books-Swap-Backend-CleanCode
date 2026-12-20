@@ -15,5 +15,6 @@ namespace Books_Swap.Application.CQRS.Handlers.QueryHandlers.BooksQueryHandlers.
     {
         Task<IEnumerable<Book>> HandleAsync(CancellationToken cancellationToken);
         Task<IEnumerable<Book>> HandleAsync(BookFieldSearch bookParamSingleSearch, CancellationToken cancellationToken);
+        Task<Book> HandleAsync(int bookId, CancellationToken cancellationToken);
     }
 }

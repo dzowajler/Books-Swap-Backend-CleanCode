@@ -22,16 +22,16 @@ namespace Books_Swap_Backend_CleanCode.Controllers
             return _booksSearchService.GetAllBooksAsync(cancellationToken);
         }
 
-        [HttpGet("/books/{id:int:min(1)}")]
-        public Task<ApiResponse> GetBookByIdAsync(int id, CancellationToken cancellationToken)
+        [HttpGet("/books/{bookId:int:min(1)}")]
+        public Task<ApiResponse> GetBookByIdAsync(int bookId, CancellationToken cancellationToken)
         {
-            return _booksSearchService.GetBooksByParamsAsync(new BookQuery() { BookId = id}, cancellationToken);
+            return _booksSearchService.GetBookByIdAsync(bookId, cancellationToken);
         }
 
         [HttpGet("/books/search")]
-        public Task<ApiResponse> SearchForBooksByTitleAsync([FromQuery] string title, CancellationToken cancellationToken)
+        public Task<ApiResponse> SearchForBooksByTitleAsync([FromQuery] BookQuery bookQuery, CancellationToken cancellationToken)
         {
-            return _booksSearchService.GetBooksByParamsAsync(new BookQuery() { Title = title}, cancellationToken);
+            return _booksSearchService.GetBooksByParamsAsync(bookQuery, cancellationToken);
         }
     }
 }

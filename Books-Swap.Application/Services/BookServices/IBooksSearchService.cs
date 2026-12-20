@@ -12,5 +12,6 @@ namespace Books_Swap.Application.UseCases.BookServices
     {
         Task<ApiResponse> GetAllBooksAsync(CancellationToken cancellationToken);
         Task<ApiResponse> GetBooksByParamsAsync(BookQuery bookQuery, CancellationToken cancellationToken);
+        Task<ApiResponse> GetBookByIdAsync(int bookId, CancellationToken cancellationToken);
     }
 }
