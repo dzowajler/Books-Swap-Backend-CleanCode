@@ -12,8 +12,11 @@ namespace Books_Swap.Infrastructure.Mappers
 {
     public static class DbToDomainMappers
     {
-        public static Book ToDomainModel(this BookDb bookDb)
+        public static Book? ToDomainModel(this BookDb? bookDb)
         {
+            if (bookDb == null)
+                return null;
+
             return new Book()
             {
                 BookId = bookDb.BookId,
